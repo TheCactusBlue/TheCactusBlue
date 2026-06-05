@@ -2,7 +2,7 @@
 
 # CactusBlue
 
-I work for [Mechanize](https://mechanize.work), building eval environments for coding agents. As a side project, I'm currently building [Mikoto Platforms](https://github.com/mikotoIO/mikoto), the world's first antisocial network. I usually work with Rust, TypeScript, React, and Kubernetes, but I try out new technologies for fun.
+I work for [Mechanize](https://mechanize.work), building RL environments for coding agents. As a side project, I'm currently building [Mikoto Platforms](https://github.com/mikotoIO/mikoto), the world's first antisocial network. I usually work with Rust, TypeScript, React, and Kubernetes, but I try out new technologies for fun.
 
 my personal obsessions include:
 
